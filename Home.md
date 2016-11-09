@@ -1,6 +1,6 @@
-# Vítejte na Let-me-translate-that-for-you wiki!
+# Welcome to the Let-me-translate-that-for-you wiki!
 
-Permutace stránky http://lmgtfy.com/ pro překlady (školní projekt).
+Permutation of the page http://lmgtfy.com/ for translations (school project A4M33VIA).
 
 
 
